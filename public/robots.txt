@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kritikabhachawat-tech.github.io/cspo/sitemap.xml

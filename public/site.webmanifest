@@ -1,0 +1,13 @@
+{
+  "name": "Kritika Bhachawat Jain — Portfolio",
+  "short_name": "KBJ",
+  "start_url": "/cspo/",
+  "scope": "/cspo/",
+  "display": "browser",
+  "background_color": "#F3F5F8",
+  "theme_color": "#101B2E",
+  "icons": [
+    { "src": "/cspo/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/cspo/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
