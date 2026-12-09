@@ -58,7 +58,7 @@ export const projects: Project[] = [
       'Track MAU composition (new vs retained) alongside the headline MAU number.',
     ],
     screenshots: [
-                   'projects/product-overview.png',
+          'projects/product-overview.png',
     ],
     results: [
       'All five dashboard pages built on documented metric definitions.',
