@@ -20,7 +20,7 @@ export const site = {
    * Portrait: set to a file inside /public (e.g. 'portrait.jpg') once an approved
    * photo is available. While null, an initials monogram is shown instead.
    */
-  portrait: 'images/kritika-photo.jpg' as string | null,
+  portrait: 'images/kritika-photo.png' as string | null,
 
   /**
    * Resume: set to a file inside /public (e.g. 'Kritika_Bhachawat_Jain_Resume.pdf')
