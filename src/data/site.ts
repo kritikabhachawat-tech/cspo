@@ -20,14 +20,14 @@ export const site = {
    * Portrait: set to a file inside /public (e.g. 'portrait.jpg') once an approved
    * photo is available. While null, an initials monogram is shown instead.
    */
-  portrait: null as string | null,
+  portrait: 'images/kritika-photo.jpg' as string | null,
 
   /**
    * Resume: set to a file inside /public (e.g. 'Kritika_Bhachawat_Jain_Resume.pdf')
    * ONLY after a public version with contact details removed is approved.
    * While null, no download button is shown.
    */
-  resume: null as string | null,
+  resume: 'Kritika_Bhachawat_Jain_Resume_Public.pdf' as string | null,
 
   targetRoles: [
     'Associate Product Manager',
