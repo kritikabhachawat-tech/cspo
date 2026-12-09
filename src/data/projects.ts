@@ -57,9 +57,12 @@ export const projects: Project[] = [
       'Shift acquisition focus towards channels with stronger cohort retention, not just volume.',
       'Track MAU composition (new vs retained) alongside the headline MAU number.',
     ],
-    screenshots: [
-          'projects/product-overview.png',
-    ],
+   screenshots: [
+  'projects/product-overview.png',
+  'projects/retention-cohort.png',
+  'projects/acquisition-funnel.png',
+  'projects/analytics-insights.png',
+],
     results: [
       'All five dashboard pages built on documented metric definitions.',
       'Every chart reconciles with a re-runnable SQL query.',
