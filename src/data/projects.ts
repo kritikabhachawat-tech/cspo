@@ -18,7 +18,7 @@ export const projects: Project[] = [
     number: '01',
     title: 'Product Analytics Dashboard',
     category: 'Product Analytics',
-    status: 'Conceptual',
+    status: 'Completed',
     summary:
       'An executive view of acquisition, conversion, retention and churn built on public e-commerce event data.',
     tools: ['SQL', 'Python', 'Power BI'],
