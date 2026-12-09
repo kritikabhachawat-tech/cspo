@@ -58,10 +58,22 @@ export const projects: Project[] = [
       'Track MAU composition (new vs retained) alongside the headline MAU number.',
     ],
    screenshots: [
-  'projects/product-overview.png',
-  'projects/retention-cohort.png',
-  'projects/acquisition-funnel.png',
-  'projects/analytics-insights.png',
+  {
+    src: 'projects/product-overview.png',
+    alt: 'Product Analytics Dashboard - Overview',
+  },
+  {
+    src: 'projects/retention-cohort.png',
+    alt: 'Product Analytics Dashboard - Retention and Cohort Analysis',
+  },
+  {
+    src: 'projects/acquisition-funnel.png',
+    alt: 'Product Analytics Dashboard - Acquisition and Conversion Funnel',
+  },
+  {
+    src: 'projects/analytics-insights.png',
+    alt: 'Product Analytics Dashboard - Revenue and Key Insights',
+  },
 ],
     results: [
       'All five dashboard pages built on documented metric definitions.',
